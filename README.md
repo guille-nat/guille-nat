@@ -76,8 +76,8 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-No hay efemérides para hoy (12-02). La más cercana es del **11-20**:
-- 1985: Microsoft lanza **Windows 1.0**.
+**Un día como hoy (12-04):**
+- 1995: Netscape y Sun anuncian **JavaScript**, el lenguaje que terminaría dominando la web.
 <!--EFEMERIDES_END-->
 
 <sub>Se actualiza solo todos los días con GitHub Actions.</sub>
