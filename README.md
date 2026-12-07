@@ -76,7 +76,7 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-No hay efemérides para hoy (12-06). La más cercana es del **12-04**:
+No hay efemérides para hoy (12-07). La más cercana es del **12-04**:
 - 1995: Netscape y Sun anuncian **JavaScript**, el lenguaje que terminaría dominando la web.
 <!--EFEMERIDES_END-->
 
