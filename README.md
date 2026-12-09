@@ -76,8 +76,9 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-No hay efemérides para hoy (12-08). La más cercana es del **12-04**:
-- 1995: Netscape y Sun anuncian **JavaScript**, el lenguaje que terminaría dominando la web.
+**Un día como hoy (12-09):**
+- 1906: Nace **Grace Hopper**, pionera de los compiladores y madre de COBOL.
+- 1968: **Douglas Engelbart** realiza la 'Madre de Todas las Demos', presentando el ratón, la interfaz gráfica de usuario y el hipertexto.
 <!--EFEMERIDES_END-->
 
 <sub>Se actualiza solo todos los días con GitHub Actions.</sub>
