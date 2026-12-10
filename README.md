@@ -76,9 +76,8 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-**Un día como hoy (12-09):**
-- 1906: Nace **Grace Hopper**, pionera de los compiladores y madre de COBOL.
-- 1968: **Douglas Engelbart** realiza la 'Madre de Todas las Demos', presentando el ratón, la interfaz gráfica de usuario y el hipertexto.
+**Un día como hoy (12-10):**
+- 1815: Nace **Ada Lovelace**, autora del primer algoritmo pensado para una máquina.
 <!--EFEMERIDES_END-->
 
 <sub>Se actualiza solo todos los días con GitHub Actions.</sub>
