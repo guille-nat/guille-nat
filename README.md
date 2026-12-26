@@ -76,7 +76,7 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-No hay efemérides para hoy (12-25). La más cercana es del **12-10**:
+No hay efemérides para hoy (12-26). La más cercana es del **12-10**:
 - 1815: Nace **Ada Lovelace**, autora del primer algoritmo pensado para una máquina.
 <!--EFEMERIDES_END-->
 
