@@ -76,8 +76,8 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-No hay efemérides para hoy (12-31). La más cercana es del **12-10**:
-- 1815: Nace **Ada Lovelace**, autora del primer algoritmo pensado para una máquina.
+**Un día como hoy (01-01):**
+- 1970: Comienza la **Unix Epoch** (00:00:00 UTC), el punto de referencia temporal para sistemas operativos tipo Unix.
 <!--EFEMERIDES_END-->
 
 <sub>Se actualiza solo todos los días con GitHub Actions.</sub>
