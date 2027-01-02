@@ -76,7 +76,7 @@ Sistemas que diseñé y sostengo en producción, más algunos repos abiertos. Lo
 ## 📻 Team radio · Efemérides de la programación
 
 <!--EFEMERIDES_START-->
-**Un día como hoy (01-01):**
+No hay efemérides para hoy (01-02). La más cercana es del **01-01**:
 - 1970: Comienza la **Unix Epoch** (00:00:00 UTC), el punto de referencia temporal para sistemas operativos tipo Unix.
 <!--EFEMERIDES_END-->
 
